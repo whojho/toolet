@@ -18,22 +18,6 @@ Keep several lists in one place: give each one a name, add tasks one by one, and
 
 The gallery shows the main screen, the bottom panel used to create and switch lists, and the full-screen expanded list view.
 
-## Features
-
-- Multiple named lists; rename a list in the expanded view.
-- A new task row appears only after the previous one has text, so the screen stays tidy.
-- Delete a task row with the `X` button; delete a whole list from the bottom panel.
-- Swipe left or right to switch lists; pull up the bottom panel to create a new one.
-- Tap a list to expand it to the full screen. Close it with the close button, the Back button, or a double tap.
-- Automatic local saving with DataStore Preferences, with smooth animations throughout.
-- Material 3 design with dynamic color on Android 12+ and support for the system dark theme.
-
-## Tech stack
-
-- Kotlin, Jetpack Compose, Material 3
-- AndroidX DataStore Preferences for local storage
-- Minimum SDK: 21 (Android 5.0); target SDK: 35
-- AGP 8.7.3, Kotlin 2.0.21, Compose BOM 2024.12.01
 
 ## Build and install
 
