@@ -10,11 +10,13 @@ Keep several lists in one place: give each one a name, add tasks one by one, and
 
 ## Screenshots
 
-| | |
-|:---:|:---:|
-| <img src="Screenshot_2026-12-15-23-00-00-575_com.example.todolist.jpg" alt="Main list screen" width="260" /> | <img src="Screenshot_2026-12-15-23-00-04-430_com.example.todolist.jpg" alt="Lists panel" width="260" /> |
-| <img src="Screenshot_2026-12-15-23-00-06-649_com.example.todolist.jpg" alt="Switching between lists" width="260" /> | <img src="Screenshot_2026-12-15-23-00-17-257_com.example.todolist.jpg" alt="Several lists in the panel" width="260" /> |
-| <img src="Screenshot_2026-12-15-23-00-18-914_com.example.todolist.jpg" alt="Expanded list view" width="260" /> | |
+<p align="center">
+  <a href="Screenshot_2026-12-15-23-00-00-575_com.example.todolist.jpg"><img src="Screenshot_2026-12-15-23-00-00-575_com.example.todolist.jpg" alt="Main list screen" width="170" /></a>
+  <a href="Screenshot_2026-12-15-23-00-04-430_com.example.todolist.jpg"><img src="Screenshot_2026-12-15-23-00-04-430_com.example.todolist.jpg" alt="Lists panel" width="170" /></a>
+  <a href="Screenshot_2026-12-15-23-00-06-649_com.example.todolist.jpg"><img src="Screenshot_2026-12-15-23-00-06-649_com.example.todolist.jpg" alt="Switching between lists" width="170" /></a>
+  <a href="Screenshot_2026-12-15-23-00-17-257_com.example.todolist.jpg"><img src="Screenshot_2026-12-15-23-00-17-257_com.example.todolist.jpg" alt="Several lists in the panel" width="170" /></a>
+  <a href="Screenshot_2026-12-15-23-00-18-914_com.example.todolist.jpg"><img src="Screenshot_2026-12-15-23-00-18-914_com.example.todolist.jpg" alt="Expanded list view" width="170" /></a>
+</p>
 
 The gallery shows the main screen, the bottom panel used to create and switch lists, and the full-screen expanded list view.
 
